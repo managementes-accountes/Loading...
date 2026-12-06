@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loading...</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #95959518;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            text-align: center;
+        }
+
+        .loader {
+            width: 70px;
+            height: 70px;
+            border: 5px solid #e3f1ff;
+            border-top: 5px solid #2196f3;
+            border-radius: 50%;
+            animation: spin 0.9s linear infinite;
+            box-shadow: 0 0 18px #2196f322;
+        }
+
+        p {
+            margin-top: 24px;
+            font-size: 13px;
+            color: #8a9aaa;
+            letter-spacing: 2px;
+            animation: pulse 1s ease-in-out infinite;
+        }
+
+        @keyframes spin {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        @keyframes pulse {
+            50% {
+                opacity: 0.4;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="loader"></div>
+        <p>Loading...</p>
+    </div>
+
+    <script>
+        setTimeout(() => {
+            window.location.replace("https://www.youtube.com");
+        }, 250);
+    </script>
+
+</body>
+</html>
